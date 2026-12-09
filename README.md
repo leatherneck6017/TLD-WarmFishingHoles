@@ -10,14 +10,13 @@ It's built for tip-ups. Set them out by a fire, go off and do something else, an
 ## Features
 
 - A hole counts as warm when the heat sources close to it add up to enough heat. By default that's 20 C from sources within 5 m.
-- Any heat source counts by default, so fires, wood stoves and heaters all work. You can limit it to fires.
+- Any heat source counts by default, so fires, wood stoves and barrels all work. You can limit it to fires if you want.
 - Pause mode (the default) stops the ice from growing while the hole is warm.
 - Thaw mode also melts the ice back while the hole is warm, at a rate you choose.
 - Works on holes with a tip-up out and on idle holes.
 - Sleeping and waiting are handled. If a fire runs out of fuel partway through, the hole only stays warm until then, and the rest of the time freezes as normal.
 - Coming back to a hole after being away: if the fire is still going, the hole stayed warm the whole time.
 - Only the heat near the hole counts. A big fire far away does nothing.
-- The game's own freezing speeds aren't touched, so it works alongside [Homestead](https://www.nexusmods.com/thelongdark/mods/148)'s fishing huts.
 
 ## Settings
 
@@ -33,7 +32,7 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 
 ## Requirements
 
-- The Long Dark v2.60
+- The Long Dark (tested on v2.61)
 - MelonLoader 0.7.2
 - [ModSettings](https://github.com/DigitalzombieTLD/ModSettings)
 
