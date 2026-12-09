@@ -38,6 +38,8 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 
 ## Installation
 
+<details><summary>Instructions</summary>
+
 1. Download the latest release and extract it.
 2. Copy the `WarmFishingHoles` folder into your game's `Mods` folder (for example, `E:\SteamLibrary\steamapps\common\TheLongDark\Mods`), so it looks like this:
 
@@ -53,6 +55,8 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 3. Make sure ModSettings is installed too.
 4. Launch the game and set your options under OPTIONS > MOD SETTINGS > WARM FISHING HOLES.
 
+</details>
+
 ## Good to know
 
 - The heat is what the game itself works out at the hole. A fire that's burning low gives less, so if a hole near a dying fire starts freezing again, that's why. Lower MINIMUM HEAT if you want it to hold on longer.
@@ -62,10 +66,14 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 
 ## Building from Source
 
+<details><summary>Instructions</summary>
+
 1. Clone or open the project in Visual Studio / .NET SDK targeting `net6.0`.
 2. Update `TLDPath` in `src/WarmFishingHoles/WarmFishingHoles.csproj` to point to your The Long Dark installation directory (currently set to `E:\SteamLibrary\steamapps\common\TheLongDark`).
 3. Build the project so references from `$(TLDPath)\MelonLoader\net6\*.dll`, `$(TLDPath)\MelonLoader\Il2CppAssemblies\*.dll` and `$(TLDPath)\Mods\ModSettings.dll` resolve.
 4. On a successful build, `BuildActions.targets` copies `WarmFishingHoles.dll` and `manifest.json` into `Mods\WarmFishingHoles\` automatically.
+
+</details>
 
 ## Credits
 
