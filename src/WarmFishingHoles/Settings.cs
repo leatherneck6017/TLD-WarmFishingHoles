@@ -77,7 +77,8 @@ namespace WarmFishingHoles
             {
                 // an unreadable json would leave us with no settings, so start fresh
                 MelonLoader.MelonLogger.Warning("Couldn't read WarmFishingHoles.json, resetting to defaults: " + e.GetBaseException().Message);
-                File.Delete(Path.Combine(dir, "WarmFishingHoles.json"));
+                if (File.Exists(Path.Combine(dir, "WarmFishingHoles.json")))
+                    File.Delete(Path.Combine(dir, "WarmFishingHoles.json"));
                 settings = new WarmSettings();
             }
             settings.AddToModSettings("WARM FISHING HOLES");
