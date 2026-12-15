@@ -36,7 +36,7 @@ namespace WarmFishingHoles
         public int Mode = 0;
 
         [Name("Thaw rate")]
-        [Description("How much of a hole melts in one game hour while it's warm. Only used in Thaw mode.")]
+        [Description("How much of a hole melts in one game hour when it's just warm enough. A bigger or closer fire melts it faster, up to three times this. Only used in Thaw mode.")]
         [Slider(5f, 100f, 20, NumberFormat = "{0,3:D}%")]
         public int ThawRate = 25;
 

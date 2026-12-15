@@ -12,7 +12,7 @@ It's built for tip-ups. Set them out by a fire, go off and do something else, an
 - A hole counts as warm when the heat sources close to it add up to enough heat. By default that's 20 C from sources within 5 m.
 - Any heat source counts by default, so fires, wood stoves and barrels all work. You can limit it to fires if you want.
 - Pause mode (the default) stops the ice from growing while the hole is warm.
-- Thaw mode also melts the ice back while the hole is warm, at a rate you choose.
+- Thaw mode also melts the ice back while the hole is warm. A bigger or closer fire melts the hole faster.
 - Works on holes with a tip-up out and on idle holes.
 - Sleeping and waiting are handled. If a fire runs out of fuel partway through, the hole only stays warm until then, and the rest of the time freezes as normal.
 - Coming back to a hole after being away: if the fire is still going, the hole stayed warm the whole time.
@@ -27,7 +27,7 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 - MINIMUM HEAT (default 20 C): how much heat the sources near the hole need to add up to before it counts as warm. From 1 to 50.
 - MAXIMUM DISTANCE (default 5 M): only heat sources this close to the hole count. From 1 to 15.
 - MODE (default PAUSE): PAUSE stops the ice from growing. THAW melts it back too.
-- THAW RATE (default 25%): how much of a hole melts in one game hour while it's warm. Only shows up in THAW mode. From 5 to 100.
+- THAW RATE (default 25%): how much of a hole melts in one game hour when it's just warm enough. More heat melts it faster, up to three times this rate. Only shows up in THAW mode. From 5 to 100.
 - DEBUG LOG (default off): writes to the MelonLoader log when a hole starts or stops being warm. Turn this on if something doesn't work, and include `MelonLoader/Latest.log` when you report it.
 
 ## Requirements
@@ -63,6 +63,7 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 - The ice is held the moment the heat is enough, and it picks up again the moment it isn't.
 - If a fire burned out while you were away from the area, the game doesn't remember how long it lasted, so the hole freezes as normal for all of that time. A fire that's still going when you come back keeps it open for the whole time.
 - In THAW mode, a hole that had frozen all the way over can melt open again without breaking the ice.
+- When you come back to a hole after being away, THAW mode melts it using the heat at the hole when you come back, since the game doesn't keep track of the heat while you were gone.
 
 ## Building from Source
 

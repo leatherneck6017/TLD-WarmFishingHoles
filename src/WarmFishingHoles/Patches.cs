@@ -23,12 +23,12 @@ namespace WarmFishingHoles
                 if (!s.Thaw && __instance.m_FrozenPercent >= 100)
                     return;
                 float minutes = GameManager.GetTimeOfDayComponent().GetTODMinutes(Time.deltaTime);
-                float warmMinutes = Warmth.WarmMinutes(__instance.transform.position, minutes, true);
+                float warmMinutes = Warmth.WarmMinutes(__instance.transform.position, minutes, true, out float heat);
                 Note(__instance, warmMinutes > 0f);
                 if (warmMinutes <= 0f)
                     return;
                 if (s.Thaw && __instance.NormalizedFrozen > 0f)
-                    __instance.SetNormalizedFrozen(__instance.NormalizedFrozen - warmMinutes / 60f * s.ThawRate / 100f);
+                    __instance.SetNormalizedFrozen(__instance.NormalizedFrozen - warmMinutes / 60f * Warmth.ThawPerHour(heat));
                 // the fire died partway through a long frame: the rest of it freezes as normal
                 if (warmMinutes < minutes)
                     __instance.UpdateFrozenState(minutes - warmMinutes);
@@ -55,11 +55,12 @@ namespace WarmFishingHoles
                 if (!WarmFishingHolesMod.Enabled || __instance.PauseFreezing)
                     return;
                 float away = (GameManager.GetTimeOfDayComponent().GetHoursPlayedNotPaused() - saveData.m_HoursPlayed) * 60f;
-                if (away <= 0f || Warmth.WarmMinutes(saveData.m_Position, away, false) <= 0f)
+                if (away <= 0f || Warmth.WarmMinutes(saveData.m_Position, away, false, out float heat) <= 0f)
                     return;
                 var s = Settings.settings;
                 if (s.Thaw)
-                    saveData.m_NormalizedFrozen = Mathf.Max(0f, saveData.m_NormalizedFrozen - away / 60f * s.ThawRate / 100f);
+                    // we can't know the heat while you were away, so melt at the speed the heat gives right now
+                    saveData.m_NormalizedFrozen = Mathf.Max(0f, saveData.m_NormalizedFrozen - away / 60f * Warmth.ThawPerHour(heat));
                 // paused, the game skips its freezing for the whole time away
                 __instance.PauseFreezing = true;
                 __state = true;
