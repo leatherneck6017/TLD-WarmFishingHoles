@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 - Unreleased
+## [1.0.0] - 18-Dec-26
 
 - First version of Warm Fishing Holes: ice fishing holes stop freezing over while a heat source is burning close to them.
 - Works for idle holes and holes with a tip-up out. Any heat source counts by default (fires, stoves and heaters), or you can limit it to fires.

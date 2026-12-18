@@ -3,6 +3,8 @@
 [![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-WarmFishingHoles/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-WarmFishingHoles/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-WarmFishingHoles/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-WarmFishingHoles/releases/latest)
 
+<img width="960" height="540" alt="Warm Fishing Holes" src="imgs/WarmFishingHoles-thumbnail.png" />
+
 Ice fishing holes freeze over again on their own, and a hole you cut next to a roaring fire does it just as fast as one out in the cold. Warm Fishing Holes fixes that. While a fire (or any other heat source) is burning close to a hole, the ice doesn't grow back.
 
 It's built for tip-ups. Set them out by a fire, go off and do something else, and the holes are still open when you come back. Holes you're just fishing at by hand are covered too.
@@ -33,7 +35,7 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 ## Requirements
 
 - The Long Dark (tested on v2.61)
-- MelonLoader 0.7.2
+- MelonLoader v0.7.2
 - [ModSettings](https://github.com/DigitalzombieTLD/ModSettings)
 
 ## Installation
@@ -79,9 +81,8 @@ Open OPTIONS > MOD SETTINGS > WARM FISHING HOLES. Settings are saved in `Mods/Wa
 ## Credits
 
 - Hinterland Studio for creating this amazing game
-- Other TLD modders for inspiration and reference materials
-- The TLD Modding Discord server for guidance, testing, and feedback
-- Modding Framework and Libraries: MelonLoader, Harmony (HarmonyLib), Il2CppInterop, and ModSettings
+- DigitalzombieTLD for [ModSettings](https://github.com/DigitalzombieTLD/ModSettings)
+- The TLD Modding Discord for feedback and guidance
 
 ## Issues
 
@@ -89,7 +90,7 @@ If you encounter any, please report them on the [GitHub Issues](https://github.c
 
 ## AI Disclaimer
 
-AI tools were consulted during the development of this mod as part of my learning process for exploring The Long Dark's IL2CPP APIs and troubleshooting. All code was tested and verified in-game.
+AI tools were used during development for research and troubleshooting. All code was reviewed and tested in-game.
 
 ## License
 
